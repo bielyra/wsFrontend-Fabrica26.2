@@ -1,0 +1,14 @@
+input{
+    display: block;
+    margin-bottom: 1rem;
+}
+@font-face {
+  font-family: 'Overwatch';
+  src: url('./assets/fonts/OVERWATCH.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+h1{
+    font-family: 'Overwatch', sans-serif;
+}
