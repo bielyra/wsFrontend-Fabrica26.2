@@ -1,17 +1,8 @@
-import React from 'react';
 import './App.css';
-import axios from "axios";
+import Overwatch from './components/Overwatch';
 
 function App() {
-
-  const requisicaoAPI = async () =>{
-    const respostaAPI = await axios.get("https://overfast-api.tekrop.fr/heroes");
-
-    console.log(respostaAPI.data);
-  }
-
-  requisicaoAPI();
-
+  return <Overwatch />;
 }
 
 export default App;
