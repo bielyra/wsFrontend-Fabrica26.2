@@ -13,6 +13,17 @@
   grid-template-columns: 90px minmax(0, 1fr) 260px;
 }
 
+/* Subtitulo, logo abaixo do titulo. Sem o grid-column o auto-placement jogava
+   este <p> na primeira coluna, a de 90px: centralizar ali nao teria efeito
+   nenhum, porque a caixa toda tem 90px de largura. Spanning ate a ultima linha
+   (-1) em vez de ate a 4 para valer tambem no mobile, que so tem 2 colunas. */
+.herois .descricao {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
 .herois-lista {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));

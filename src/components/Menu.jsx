@@ -21,8 +21,12 @@ export default function Menu() {
             Contato
           </a>
         </li>
-        <li>
-          <a className="botao" href="https://overwatch.blizzard.com/pt-br/" target="_blank" rel="noopener noreferrer"
+        <li className="menu-botao">
+          <a
+            className="botao"
+            href="https://overwatch.blizzard.com/pt-br/"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             Jogue Agora
           </a>

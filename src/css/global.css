@@ -30,7 +30,6 @@ body {
   grid-template-columns: 1fr 120px minmax(300px, 800px) 1fr;
 }
 
-
 .menu {
   grid-column: 1 / 5;
   top: 16px;
@@ -46,6 +45,7 @@ body {
 }
 
 .menu ul {
+  flex: 1;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -62,6 +62,25 @@ body {
   text-transform: uppercase;
   font-size: 0.875rem;
   letter-spacing: .1em;
+}
+
+/* o CTA fica colado na borda direita da barra */
+.menu-botao {
+  margin-left: auto;
+}
+
+.menu .botao {
+  margin-right: 0;
+  padding: 10px 20px;
+  border-radius: 4px;
+  background: #E65D0F;
+  color: #FFFFFF;
+  transition: background .2s;
+}
+
+.menu .botao:hover,
+.menu .botao:focus-visible {
+  background: #C44D0C;
 }
 
 .grid-section {
@@ -92,7 +111,6 @@ body {
   font-family: "Overwatch", "Orbitron", sans-serif;
 }
 
-
 .herois h2 {
   font-family: "Montserrat", sans-serif;
   font-size: 1rem;
@@ -113,6 +131,7 @@ body {
 
 .herois p {
   font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
   line-height: 1.2;
   margin-bottom: 1rem;
 }
