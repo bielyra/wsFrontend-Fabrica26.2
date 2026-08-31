@@ -18,13 +18,15 @@ export const faq = [
   }
 ];
 
-// Secao de contato do rodape da pagina.
+// Secao de contato do rodape da pagina. Cada item pode ser um texto simples ou
+// um objeto { rotulo, url }: com url o Contato mostra so o rotulo, como link
+// para a url -- o endereco fica no href e nao aparece na tela.
 export const contato = {
   dados: [
-    'contato@exemplo.com',
-    '+55 (83) 9999-9999',
-    'Rua Mesmo que La, n 123',
-    'Joao Pessoa, PB',
+    { rotulo: 'Linkedin', url: 'https://www.linkedin.com/in/gabriel-lyra-91b97a24a' },
+    { rotulo: 'GitHub', url: 'https://github.com/bielyra' },
+    'Ciências da Computação - UNIPÊ',
+    'Fábrica de Software - 2026.2',
   ],
 };
 
