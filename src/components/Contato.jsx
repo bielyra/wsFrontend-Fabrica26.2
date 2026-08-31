@@ -1,4 +1,3 @@
-import mapa from '../assets/mapa.png';
 import { contato } from '../data/conteudo';
 
 export default function Contato() {
